@@ -1,0 +1,6 @@
+Source: Telco Customer Churn (IBM sample, Kaggle blastchar).
+URL: https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+Citation: IBM Cognos Analytics sample data (Telco customer churn).
+License: Apache 2.0 / database contents (Kaggle).
+Rows in sample: 15 (first 15 rows of WA_Fn-UseC_-Telco-Customer-Churn.csv). All values are real rows from the published dataset.
+The client, rollout, and revenue figures are a simulation. No real client named.
