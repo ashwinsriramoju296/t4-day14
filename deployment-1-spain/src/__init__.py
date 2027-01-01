@@ -1,0 +1,1 @@
+"""Spain hospitality booking cancellation risk deployment."""
