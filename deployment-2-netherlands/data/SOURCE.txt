@@ -1,0 +1,6 @@
+Source: NASA C-MAPSS turbofan degradation (NASA PCoE), FD001 subset.
+URL: https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository
+Citation: Saxena, A., Goebel, K. (2008). Turbofan Engine Degradation Simulation Data Set. NASA PCoE.
+License: public domain (NASA).
+Rows in sample: 12 (first 12 rows of train_FD001.txt, space-delimited, converted to CSV). All values are real rows from the published dataset.
+The client, rollout, and revenue figures are a simulation. No real client named.
