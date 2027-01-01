@@ -1,0 +1,6 @@
+Source: Kaggle Hotel Booking Demand (Antonio, Almeida, Nunes 2019).
+URL: https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
+Citation: Antonio, N., de Almeida, A., Nunes, L. (2019). Hotel Booking Demand Datasets. Data in Brief, 22, 41-49.
+License: CC BY 4.0.
+Rows in sample: 12 (first 12 rows of hotel_bookings.csv). All values are real rows from the published dataset.
+The client, rollout, and revenue figures are a simulation. No real client is named.
